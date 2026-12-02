@@ -177,3 +177,7 @@
 ---
 
 ## 📁 Folder Structure
+
+If you like this project, please consider sponsoring me
+
+💖 Sponsor Me
